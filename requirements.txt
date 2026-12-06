@@ -6,3 +6,4 @@ python-barcode>=0.15
 reportlab>=4.2
 jdatetime>=5.0
 Pillow>=10.0
+pyqtgraph>=0.13.3
